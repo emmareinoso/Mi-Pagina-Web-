@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo Informático | Emma</title>
+    <style>
+        /* Estilos Base */
+        :root {
+            --neon-blue: #00f2ff;
+            --neon-purple: #bc13fe;
+            --dark-bg: #0a0a0c;
+            --glass-bg: rgba(255, 255, 255, 0.05);
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--dark-bg);
+            color: white;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Fondo Animado de Matrix/Tech */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(rgba(10, 10, 12, 0.9), rgba(10, 10, 12, 0.9)),
+                        url('https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            z-index: -1;
+        }
+
+        /* Header con Efecto Glow */
+        header {
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: radial-gradient(circle, rgba(0, 242, 255, 0.1) 0%, transparent 70%);
+        }
+
+        h1 {
+            font-size: 4rem;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            color: var(--neon-blue);
+            text-shadow: 0 0 10px var(--neon-blue), 0 0 20px var(--neon-blue);
+            animation: pulse 2s infinite alternate;
+        }
+
+        @keyframes pulse {
+            from { opacity: 0.8; }
+            to { opacity: 1; text-shadow: 0 0 20px var(--neon-blue), 0 0 40px var(--neon-blue); }
+        }
+
+        /* Contenedor Principal */
+        .container {
+            max-width: 1000px;
+            margin: -50px auto 50px;
+            padding: 20px;
+        }
+
+        /* Tarjetas de Contenido */
+        .card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: var(--neon-purple);
+            box-shadow: 0 0 20px rgba(188, 19, 254, 0.2);
+        }
+
+        h2 {
+            color: var(--neon-purple);
+            border-left: 4px solid var(--neon-purple);
+            padding-left: 15px;
+        }
+
+        /* Grilla de Tecnologías */
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .tech-item {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: bold;
+            border: 1px solid var(--neon-blue);
+        }
+
+        /* Botón Interactiva */
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: transparent;
+            color: var(--neon-blue);
+            border: 2px solid var(--neon-blue);
+            text-decoration: none;
+            text-transform: uppercase;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: var(--neon-blue);
+            color: black;
+            box-shadow: 0 0 30px var(--neon-blue);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.9rem;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Informática Avanzada</h1>
+        <p>Explorando el Hardware y el Código</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="card">
+            <h2>Hardware y Mantenimiento</h2>
+            <p>La base de toda tecnología es el hardware. Dominar el ensamblaje de estaciones de trabajo, la aplicación técnica de pasta térmica y la arquitectura de placas base como la Intel D845GLAD es vital para cualquier experto.</p>
+            <div class="tech-grid">
+                <div class="tech-item">🔧 Ensamblaje</div>
+                <div class="tech-item">🖥️ Mantenimiento</div>
+                <div class="tech-item">🔌 Arquitectura</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Desarrollo de Software</h2>
+            <p>El poder de crear herramientas digitales a través de patrones como **MVC (Model-View-Controller)** en Java y la interactividad de la web moderna con JavaScript.</p>
+            <button class="btn" onclick="alert('Iniciando protocolo de sistema...')">Ejecutar Sistema</button>
+        </div>
+
+        <div class="card">
+            <h2>Ciencia y Tecnología</h2>
+            <p>Desde la química orgánica aplicada hasta el electromagnetismo, la informática se apoya en las leyes de la física y la biología para seguir evolucionando.</p>
+        </div>
+
+    </div>
+
+ 
+
+</body>
+</html>
